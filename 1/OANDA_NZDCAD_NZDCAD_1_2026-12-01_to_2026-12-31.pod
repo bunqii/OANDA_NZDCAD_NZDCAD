@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_NZDCAD_NZDCAD_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_NZDCAD_NZDCAD_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 7805,
+  "row_count": 9232,
   "first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 26
   },
   "last_candle": {
-    "time": 1796731620,
-    "Time": "2026-12-08T12:07:00.000000000Z",
-    "open": 0.76924,
-    "high": 0.76935,
-    "low": 0.76924,
-    "close": 0.76929,
-    "volume": 13
+    "time": 1796819220,
+    "Time": "2026-12-09T12:27:00.000000000Z",
+    "open": 0.77314,
+    "high": 0.77319,
+    "low": 0.77311,
+    "close": 0.77311,
+    "volume": 10
   },
   "csv_file": "OANDA_NZDCAD_NZDCAD_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 7805,
+  "csv_row_count": 9232,
   "csv_first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 26
   },
   "csv_last_candle": {
-    "time": 1796731620,
-    "Time": "2026-12-08T12:07:00.000000000Z",
-    "open": 0.76924,
-    "high": 0.76935,
-    "low": 0.76924,
-    "close": 0.76929,
-    "volume": 13
+    "time": 1796819220,
+    "Time": "2026-12-09T12:27:00.000000000Z",
+    "open": 0.77314,
+    "high": 0.77319,
+    "low": 0.77311,
+    "close": 0.77311,
+    "volume": 10
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-08T12:08:28.000000000Z",
-  "generated_at": "2026-12-08T12:08:28.000000000Z",
+  "verified_at": "2026-12-09T12:28:21.000000000Z",
+  "generated_at": "2026-12-09T12:28:21.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-07T08:30:00Z",
-        "to": "2026-12-08T12:08:00Z",
+        "from": "2026-12-08T12:02:00Z",
+        "to": "2026-12-09T12:28:00Z",
         "code": 200,
         "msg": "OK"
       }
